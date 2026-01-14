@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#BEF6B7;
+}
+.navi {
+    z-index: 1000;
+    background-color: #1A472A;
+    text-align: center;
+    width: 100%;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+}
+
+.navi_1 {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding:10px
+}
+
+.navi_1:hover {
+    background-color: #2D8659;
+    text-decoration: underline;
+    border-radius: 5px;
+}
+
+.banner1 {
+    background-image: url(https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1200);
+    text-align: center;
+    font-size: 20px;
+    padding:100px;
+    width: 100%;
+}
+.head1:hover {
+    color: #0000FF;
+}
+
+.banner2 {
+    text-align: center;
+    color: white;
+    background-image: url(https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=1200);
+    padding:100px;
+    margin: 30px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+.picture img {
+    width: 300px;
+    border-radius: 10px;
+    transition: all 2s ease;
+}
+.picture img:hover {
+    transform: scale(1.2) ;
+}
+
+.intro {
+    color:#668E47;
+    background-color: white;
+    padding:30px;
+    margin: 30px;
+}
+.head2 {
+    border-right: 5px solid #2D8659 ;
+}
+
+.note1 {
+    border-left: 5px solid #FFC107;
+    background-color: #FFF3CD;
+    border-radius: 5px;
+    padding:30px;
+}
+
+.table {
+    width: 100%;
+    margin: 10px;
+}
+.tablehead {
+    color:white;
+    background-color: #1A472A;
+}
+
+.data {
+    border-bottom: 1px solid gray;
+}
+
+.row:hover {
+    background-color:#F5F5F5;
+}
+
+.head3 {
+    color:#2D8659;
+}
+.list {
+    border-bottom: 1px dotted gray;
+}
+.total {
+    background-color: #F0F0F0;
+    text-align: center;
+}
+.headform {
+    border-bottom: 5px solid #9ACD32;
+}
+.form {
+    color:white;
+    background-color: #A1B2FF;
+    padding:30px;
+}
+
+button {
+    background-color: #1A472A;
+    color:white;
+    padding: 10px;
+}
+button:hover {
+    background-color: #2D8659;
+}
+.foot {
+    background-color: #1A472A;
+    color:white;
+    text-align: center;
+    width: 100%;
+    padding: 20px;
+}
+.contact {
+    color:#26612C;
+    text-decoration: none;
+}
+.contact:hover {
+    text-decoration: underline;
+}
+.mxh {
+    color:#59b527;
+    text-decoration: none;
+}
+.mxh:hover {
+    text-decoration: underline;
+}
